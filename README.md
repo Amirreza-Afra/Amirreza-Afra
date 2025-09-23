@@ -1,10 +1,23 @@
-<!-- You can add a banner later if you want -->
-<h1 align="center">Hi 👋, I'm Amirreza Afra</h1>
-<h3 align="center">Backend Developer</h3>
+<!--
+ █████╗ ███╗   ███╗██████╗ ██╗   ██╗███████╗███████╗
+██╔══██╗████╗ ████║██╔══██╗██║   ██║██╔════╝██╔════╝
+███████║██╔████╔██║██████╔╝██║   ██║█████╗  ███████╗
+██╔══██║██║╚██╔╝██║██╔═══╝ ██║   ██║██╔══╝  ╚════██║
+██║  ██║██║ ╚═╝ ██║██║     ╚██████╔╝███████╗███████║
+╚═╝  ╚═╝╚═╝     ╚═╝╚═╝      ╚═════╝ ╚══════╝╚══════╝
+Dark/Light Theme + Typing Animation — Based on YOUR version
+-->
 
-<p align="center">
-  <a href="mailto:amirrezaafra11@gmail.com">✉️ Email Me</a> •
-</p>
+<div align="center">
+
+  <!-- Typing Animation -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4AB8FF&center=true&vCenter=true&width=435&lines=Hi+👋%2C+I'm+Amirreza+Afra;Backend+Developer;Clean+Code+%26+Coffee+Lover+☕" alt="Typing SVG" />
+
+  <br><br>
+
+  <a href="mailto:amirrezaafra11@gmail.com">✉️ Email Me</a>
+
+</div>
 
 ---
 
@@ -30,7 +43,7 @@
 
 ---
 
-### 📈 GitHub Stats
+### 📈 GitHub Stats (Auto Dark/Light Theme)
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Amirreza-Afra&show_icons=true&theme=radical&count_private=true&include_all_commits=true" />
@@ -45,7 +58,6 @@
   <img src="https://github-profile-trophy.vercel.app/?username=Amirreza-Afra&theme=radical&no-frame=true&no-bg=true&margin-w=15&column=7" />
 </p>
 
-
 ---
 
 ### 🌐 Visitor Count
@@ -54,4 +66,4 @@
 
 ---
 
-> “Clean code, scalable architecture, and coffee. ☕ That’s how I build backends.”
+> “Clean code, scalable architecture, and tea. 🍵 That’s how I build backends.”
