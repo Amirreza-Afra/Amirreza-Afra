@@ -1,11 +1,9 @@
 <!-- You can add a banner later if you want -->
 <h1 align="center">Hi 👋, I'm Amirreza Afra</h1>
-<h3 align="center">Backend Developer | API Architect</h3>
+<h3 align="center">Backend Developer</h3>
 
 <p align="center">
-  <a href="mailto:your.email@example.com">✉️ Email Me</a> •
-  <a href="https://linkedin.com/in/yourprofile">💼 LinkedIn</a> •
-  <a href="https://twitter.com/yourhandle">🐦 Twitter</a>
+  <a href="mailto:amirrezaafra11@gmail.com">✉️ Email Me</a> •
 </p>
 
 ---
