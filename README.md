@@ -39,7 +39,6 @@
   </tr>
 </table>
 
-> اگر دوست داری می‌تونم این جدول رو با آیکون‌های فشرده (skillicons) یا badgeهای زیباتر جایگزین کنم.
 
 ---
 
@@ -48,7 +47,6 @@
 - **Shadowed Whispers** — بازی ترس‌ناک دانشگاهی (Unreal Engine, C++/Blueprints) — منطق پازل و منوها.  
 - **Backend toolkit** — سرویس‌های NestJS با queue (Bull + Redis) و تعامل با Prisma/Postgres.
 
-> (می‌تونم برای هر پروژه یک کارت با لینک و توضیح کوتاه بسازم اگر خواستی)
 
 ---
 
