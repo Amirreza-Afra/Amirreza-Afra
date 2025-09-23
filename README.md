@@ -1,17 +1,8 @@
-<!--
- █████╗ ███╗   ███╗██████╗ ██╗   ██╗███████╗███████╗
-██╔══██╗████╗ ████║██╔══██╗██║   ██║██╔════╝██╔════╝
-███████║██╔████╔██║██████╔╝██║   ██║█████╗  ███████╗
-██╔══██║██║╚██╔╝██║██╔═══╝ ██║   ██║██╔══╝  ╚════██║
-██║  ██║██║ ╚═╝ ██║██║     ╚██████╔╝███████╗███████║
-╚═╝  ╚═╝╚═╝     ╚═╝╚═╝      ╚═════╝ ╚══════╝╚══════╝
-Dark/Light Theme + Typing Animation — Based on YOUR version
--->
 
 <div align="center">
 
   <!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4AB8FF&center=true&vCenter=true&width=435&lines=Hi+👋%2C+I'm+Amirreza+Afra;Backend+Developer;Clean+Code+%26+Tea+Lover+🍵" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4AB8FF&center=true&vCenter=true&width=500&lines=Hi+👋,+I'm+Amirreza+Afra;Backend+Developer+⚡;Node.js+%7C+NestJS+%7C+PostgreSQL;Clean+Code+%26+Tea+Lover+🍵" alt="Typing SVG" />
 
   <br><br>
 
@@ -43,7 +34,7 @@ Dark/Light Theme + Typing Animation — Based on YOUR version
 
 ---
 
-### 📈 GitHub Stats (Auto Dark/Light Theme)
+### 📈 GitHub Stats (Dark/Light Auto)
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Amirreza-Afra&show_icons=true&theme=radical&count_private=true&include_all_commits=true" />
@@ -55,15 +46,17 @@ Dark/Light Theme + Typing Animation — Based on YOUR version
 ### 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amirreza-Afra&theme=radical&no-frame=true&no-bg=true&margin-w=15&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Amirreza-Afra&theme=radical&no-frame=true&no-bg=true&margin-w=15&column=6" />
 </p>
 
 ---
 
 ### 🌐 Visitor Count
 
-![Visitor Count](https://komarev.com/ghpvc/?username=Amirreza-Afra&label=Profile%20Views&color=0e75b6&style=flat)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Amirreza-Afra&label=Profile%20Views&color=0e75b6&style=flat" alt="visitor badge"/>
+</p>
 
 ---
 
-> “Clean code, scalable architecture, and tea. 🍵 That’s how I build backends.”
+> **“Building scalable backends with clean code — powered by tea 🍵”**
