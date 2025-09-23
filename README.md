@@ -1,68 +1,75 @@
- █████╗ ███╗   ███╗██████╗ ██╗   ██╗███████╗███████╗
-██╔══██╗████╗ ████║██╔══██╗██║   ██║██╔════╝██╔════╝
-███████║██╔████╔██║██████╔╝██║   ██║█████╗  ███████╗
-██╔══██║██║╚██╔╝██║██╔═══╝ ██║   ██║██╔══╝  ╚════██║
-██║  ██║██║ ╚═╝ ██║██║     ╚██████╔╝███████╗███████║
-╚═╝  ██╔╝╚═╝     ╚═╝╚═╝      ╚═════╝ ╚══════╝╚══════╝
+<!-- README.md — Minimal & Modern for Amirreza Afra -->
 
 <div align="center">
+  <h1>👋 Hi, I’m <strong>Amirreza Afra</strong></h1>
+  <p><em>Backend Developer</em></p>
 
-  <!-- Typing Animation -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4AB8FF&center=true&vCenter=true&width=500&lines=Hi+👋,+I'm+Amirreza+Afra;Backend+Developer+⚡;Node.js+%7C+NestJS+%7C+PostgreSQL;Clean+Code+%26+Tea+Lover+🍵" alt="Typing SVG" />
+  <p>
+    <a href="mailto:amirrezaafra11@gmail.com">✉️ Email</a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://github.com/Amirreza-Afra" target="_blank">GitHub</a>
+  </p>
 
-  <br><br>
-
-  <a href="mailto:amirrezaafra11@gmail.com">✉️ Email Me</a>
-
+  <!-- Typing animation (keeps it dynamic & small) -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&color=4AB8FF&width=640&lines=Building+scalable+backends;Node.js+%7C+NestJS+%7C+PostgreSQL;Clean+code+%2B+good+architecture" alt="typing" />
 </div>
 
 ---
 
-### 🛠️ Tech Stack — Backend Focused
-
-#### 💻 Languages & Frameworks
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-#### 🗃️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### 🧰 Tools & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+## About me
+- 👨‍💻 Focused on backend development: APIs, architecture, and clean maintainable code.  
+- ⚙️ Prefer TypeScript, Node.js, NestJS; use PostgreSQL & MongoDB depending on needs.  
+- 🧭 Currently working on distributed scraping & review aggregation systems and backend tooling.
 
 ---
 
-### 📈 GitHub Stats (Dark/Light Auto)
+## Tech stack
+<table>
+  <tr>
+    <td align="center"><strong>Languages</strong></td>
+    <td align="center"><strong>Frameworks</strong></td>
+    <td align="center"><strong>Databases</strong></td>
+    <td align="center"><strong>Tools</strong></td>
+  </tr>
+  <tr>
+    <td align="center">TypeScript · JavaScript</td>
+    <td align="center">Node.js · NestJS · Express</td>
+    <td align="center">PostgreSQL · MongoDB · MySQL</td>
+    <td align="center">Docker · Git · Postman · JWT</td>
+  </tr>
+</table>
 
+
+
+---
+
+## Selected projects
+- **chimigan** — مجموعه اسکرِیپرها برای جمع‌آوری محصولات و نظرات (Digikala, Nobat).  
+- **Shadowed Whispers** — بازی ترس‌ناک دانشگاهی (Unreal Engine, C++/Blueprints) — منطق پازل و منوها.  
+- **Backend toolkit** — سرویس‌های NestJS با queue (Bull + Redis) و تعامل با Prisma/Postgres.
+
+
+---
+
+## GitHub stats
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Amirreza-Afra&show_icons=true&theme=radical&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirreza-Afra&layout=compact&theme=radical&langs_count=6" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Amirreza-Afra&show_icons=true&theme=github_dark&count_private=true&include_all_commits=true" height="140" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirreza-Afra&layout=compact&theme=github_dark" height="140" />
 </p>
 
 ---
 
-### 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Amirreza-Afra&theme=radical&no-frame=true&no-bg=true&margin-w=15&column=6" />
+  <img src="https://komarev.com/ghpvc/?username=Amirreza-Afra&label=Profile%20views&color=0e75b6" alt="views" />
 </p>
 
 ---
 
-### 🌐 Visitor Count
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Amirreza-Afra&label=Profile%20Views&color=0e75b6&style=flat" alt="visitor badge"/>
-</p>
+## Contact
+- Email: amirrezaafra11@gmail.com  
+- Available for collaborations, code reviews, and mentoring.
 
 ---
 
-> **“Building scalable backends with clean code — powered by tea 🍵”**
+> **Status:** Building scalable backends with clean code — powered by tea 🍵
+
