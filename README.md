@@ -11,7 +11,7 @@ Dark/Light Theme + Typing Animation — Based on YOUR version
 <div align="center">
 
   <!-- Typing Animation -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4AB8FF&center=true&vCenter=true&width=435&lines=Hi+👋%2C+I'm+Amirreza+Afra;Backend+Developer;Clean+Code+%26+Coffee+Lover+☕" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=4AB8FF&center=true&vCenter=true&width=435&lines=Hi+👋%2C+I'm+Amirreza+Afra;Backend+Developer;Clean+Code+%26+Tea+Lover+🍵" alt="Typing SVG" />
 
   <br><br>
 
