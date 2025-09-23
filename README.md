@@ -2,7 +2,7 @@
 
 <div align="center">
   <h1>👋 Hi, I’m <strong>Amirreza Afra</strong></h1>
-  <p><em>Backend Developer</em></p>
+  <p><em>Backend Developer • Clean Code Advocate • Tea Lover 🍵</em></p>
 
   <p>
     <a href="mailto:amirrezaafra11@gmail.com">✉️ Email</a>
@@ -39,7 +39,7 @@
   </tr>
 </table>
 
-
+> اگر دوست داری می‌تونم این جدول رو با آیکون‌های فشرده (skillicons) یا badgeهای زیباتر جایگزین کنم.
 
 ---
 
@@ -48,6 +48,7 @@
 - **Shadowed Whispers** — بازی ترس‌ناک دانشگاهی (Unreal Engine, C++/Blueprints) — منطق پازل و منوها.  
 - **Backend toolkit** — سرویس‌های NestJS با queue (Bull + Redis) و تعامل با Prisma/Postgres.
 
+> (می‌تونم برای هر پروژه یک کارت با لینک و توضیح کوتاه بسازم اگر خواستی)
 
 ---
 
