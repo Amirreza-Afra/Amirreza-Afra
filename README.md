@@ -2,7 +2,7 @@
 
 <div align="center">
   <h1>👋 Hi, I’m <strong>Amirreza Afra</strong></h1>
-  <p><em>Backend Developer • Clean Code Advocate • Tea Lover 🍵</em></p>
+  <p><em>M.Sc. in Computer Engineering, specializing in Artificial Intelligence • Backend Developer • Clean Code Advocate</em></p>
 
   <p>
     <a href="mailto:amirrezaafra11@gmail.com">✉️ Email</a>
